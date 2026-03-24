@@ -9,8 +9,8 @@ app.use(express.json());
 app.use(cors());
 
 // 🔥 CONFIG (depois vamos trocar)
-const JWT_SECRET = "123456";
-const MONGO_URI = "mongodb+srv://7folhas:Senha123@cluster0.70nyzyx.mongodb.net/7folhas?retryWrites=true&w=majority";
+const JWT_SECRET = process.env.JWT_SECRET;
+const MONGO_URI = process.env.MONGO_URI;
 // 📦 MODEL
 const User = mongoose.model("User", {
   email: String,
